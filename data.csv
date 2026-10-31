@@ -33,7 +33,7 @@ Dance,Barbora Klesalova / Matej Klesal,"Matteo Zanni, Barbora Silná, Mattia Dal
 Dance,Carlota Garcia Barranco / Aleksandr Ostrovskii,"Sara Hurtado, Ksenia Monko, Kirill Khaliavin","Sara Hurtado, Ksenia Monko"
 Dance,Carlotta Argentieri / Francesco Riva,Luca Lanotte,"Luca Lanotte, David Cipolleschi"
 Dance,Carolane Soucisse / Shane Firus,"Carol Lane, Juris Razgulajevs","Carol Lane, Juris Razgulajevs. Alexandra Crenian"
-Dance,Caroline Green / Michael Parsons,"Greg Zuerlein, Tanith White","Krisilyn “Tony” Frazier, Tanith White, Greg Zuerlein, Jean-Luc Baker, Caroline Green, Michael Parsons"
+Dance,Caroline Green / Michael Parsons,"Greg Zuerlein, Tanith Belbin, Brooke Castile O'Keefe","Massimo Scali (Rd), Tanith Belbin, Dmitri Caplin (Fd)"
 Dance,Caroline Mullen / Brendan Mullen,Dmitri Ilin,"Greg Zuerlein, Tanith Belbin, Ruslan Goncharov"
 Dance,Celina Fradji / Jean-Hans Fourneaux,"Karine Arribert, Mahil Chantelauze","Karine Arribert, Mahil Chantelauze"
 Dance,Chanelle Chum / Osckar Chum,Jonathan Guerreiro,Jonathan Guerreiro
@@ -74,7 +74,7 @@ Dance,Eva Bernard / Amedeo Bonetto,"Karine Arribert-Narce, Mahil Chantelauze","K
 Dance,Eva Pate / Logan Bye,"Pasquale Camerlengo, Igor Shpilband, Natalia Deller, Adrienne Lenda, Renee Petkovski","Angelika Krylova, Pasquale Camerlengo, Igor Shpilband, Renee Petkovski"
 Dance,Eva Rozhnova / Platon Zubkov,Neil Brown,"Neil Brown, Sini Parkkinen"
 Dance,Eva Shelaeva / Ivan Solovyev,"Anjelika Krylova, Ludmila Alexeeva",Julia Goryanova
-Dance,Evgeniia Lopareva / Geoffrey Brissaud,,"Romain Haguenauer, Marie-France Dubreuil"
+Dance,Evgeniia Lopareva / Geoffrey Brissaud,"Marie-France Dubreuil, Romain Haguenauer, Patrice Lauzon","Romain Haguenauer, Marie-France Dubreuil"
 Dance,Gabriela Palomeque / Tanner White,"Mylene Girard, Francois Xavier Ouellette, Andrew Poje, Dominic Barthe","Mylene Girard, François-Xavier Ouellette"
 Dance,Gaukhar Nauryzova / Boyisangur Datiev,"Kirill Khaliavin, Sara Hurtado, Ksenia Monko",Kirill Khaliavin
 Dance,Gina Zehnder / Beda Leon Sieber,Alisa Besseghier,"Alisa Besseghier, Stéphane Lambiel"
@@ -225,7 +225,7 @@ Dance,Zofia Grzegorzewska / Oleg Muratov,"Sylwia Nowak-Trębacka, Daria Popova, 
 Men,Aaron Kim,Jeewon Kim,"Haejin Kim (Sp), Sejong Byun (Fs)"
 Men,Aaron Kulvatunyou,Viktor Pfeifer,Irina Romanova
 Men,Adam Hagara,"Vladimir Dvoynikov, Alexandra Hagarova","Jorik Hendrickx, Adam Solya, Libor Hlaváček"
-Men,Adam Siao Him Fa,Cedric Tour,Benoit Richaud
+Men,Adam Siao Him Fa,"Cedric Tour, Benoit Richaud",Benoit Richaud
 Men,Adrian Jimenez De Baldomero,"Andrejs Brovenko, Romans Pantelejevs",Julia Teplih
 Men,Aidan Victor Huestis,"Marta Andrade, Patrick Capmartin",
 Men,Aiden Yin Fan Loo,Allysha Tan,"Bryan Christopher Tan, Allysha Tan"
@@ -434,7 +434,7 @@ Men,Kazuki Tomono,"Taijin Hiraike, Yukako Sugita, Akari Sugita",Shae-Lynn Bourne
 Men,Keegan Messing,Ralph Burghart,Lance Vipond
 Men,Ken Fitterer,"Jason Briggs, Simon Briggs",Nikolai Morozov
 Men,Kenan Berdibayev,"Ilia Klimkin, Marina Shevchuk",Oleg Tazetdinov
-Men,Kevin Aymoz,"Francoise Bonnard, Silvia Fontana",Kevin Aymoz
+Men,Kevin Aymoz,"Françoise Bonnard, Silvia Fontana",Kevin Aymoz
 Men,Kirill Sheiko,"Julia Sheiko, Sergei Sheiko",Igor Tchiniaev
 Men,Kirills Korkacs,Olga Kovalkova,
 Men,Kirk Haugeto,"Rafael Arutiunian, Michal Brezina","Mari Malama (Fs), Nadezhda Kanaeva (Sp)"
@@ -656,7 +656,7 @@ Pairs,Annika Hocke / Robert Kunkel,"Nolan Seegert, Ondrej Hotarek","Luca Lanotte
 Pairs,Audrey Shin / Balazs Nagy,"Bruno Marcotte, Meagan Duhamel","John Kerr, Sylvia Fontana, John Zimmerman"
 Pairs,Aurelie Faula / Theo Belle,"Claude Peri, Lola Esbrat",Mahil Chantelauze
 Pairs,Ava Cheung / Stephen Lee,"Kirsten Moore-Towers, Jacob Cryderman","Kirsten Moore-Towers (Sp), Elizabeth Putnam Chan (Fs)"
-Pairs,Ava Kemp / Yohnatan Elizarov,"Kevin Dawe, Lee Barkell","Jeffrey Buttle, Sandra Bezic, David Wilson"
+Pairs,Ava Kemp / Yohnatan Elizarov,"Kevin Dawe, Lee Barkell","Sandra Bezic, David Wilson, Jeffrey Buttle"
 Pairs,Baylen Taich / Nikolai Apter,"Christopher Knierim, Alexa Knierim, Timothy Leduc",Katherine Hill And Alexa Knierim
 Pairs,Beau Callahan / Vladimir Furman,Marc-Andre Craig,"Joey Russell (Sp), Mylene Girard, Andrew Poje (Fs)"
 Pairs,Brianna Dion / Jacob Cote,"Marie Palladini-Hamelin, Ryan Arnold",Joey Russell
@@ -706,6 +706,7 @@ Pairs,Laura Gauch / Linus Mager,"Ioulia Chtchetinina, Jerome Blanchard","Louis T
 Pairs,Laura Heckova / Alex Valky,"Ondrej Hotarek, Luca Dematte","Ondrej Hotarek (Sp), Gabriela Hrazska (Fs)"
 Pairs,Leontina Horcickova / Jindrich Klement,"Petr Bidař, Aljona Savchenko","Petr Bidař, Barbora Prokopová, Matěj Novák"
 Pairs,Letizia Roscher / Luis Schuster,"Ingo Steuer, Pylyp Zalevskyi","Stephanie Schneider, Paul Boll, Mark Pillay"
+Pairs,Lia Pereira / Trennt Michaud,"Alison Purkiss, Nancy Lemaire, Michael Marinaro",
 Pairs,Lily Wilberforce / Mozes Jozsef Berei,"Severin Kiefer, Alison Purkiss","Alison Purkiss, Paul Boll, Mark Pillay"
 Pairs,Linzy Fitzpatrick / Keyton Bearinger,"Jim Peterson, Amanda Evora-Will",Jim Peterson
 Pairs,Louise Ehrhard / Matthis Pellegris,"Claude Peri, Lola Esbrat","Lauriane Pellegris (Sp), Pierre Loup Bouquet (Fs)"
@@ -1219,7 +1220,7 @@ Women,Luna C. Hernandez Ruiz,Andrei Griazev,Andrei Griazev
 Women,Luna Rozman,Daša Grm,Daša Grm
 Women,Luna Shimogaki,"Hui Ma, Andrew Wang, Weina Zhang",Tina Wang
 Women,Lyra Hedda Otilia Lundquister,"Regina Jensen, Alexey Fedoseev, Viktoria And Joshi Helgesson","Regina Jensen, Viktoria Helgesson"
-Women,Madeline Schizas,"Nancy Lemaire, Alison Purkiss","Alison Purkiss, Asher Hill"
+Women,Madeline Schizas,"Nancy Lemaire, Alison Purkiss",Asher Hill
 Women,Madison Chong,"Tatiana Malinina, Roman Skorniakov",Nina Petrenko
 Women,Magdalena Zawadzka,Ewa Lofek,Maciej Bernadowski
 Women,Mai Mihara,"Sonoko Nakano, Mitsuko Graham, Sei Kawahara, Masahiro Kawagoe","David Wilson, Misha Ge"
@@ -1400,7 +1401,7 @@ Women,Sadie Shen Weng,"Tammy Gambill, Damon Allen, Eddie Shipstad,  Hung-Wen Ti
 Women,Saedis Heba Gudmundsdottir,Jana Omelinová,Jana Omelinová
 Women,Safia Nurdeta Aulia Andiko,Bong Agus Nugroho,
 Women,Safiya Abayeva,Antonio Souza-Kordyeru,Sergei Verbilo
-Women,Saki Miyake,"Sonoko Nakano, Mituko Graham, Masahiro Kawagoe","Akiko Suzuki, Misha Gee"
+Women,Saki Miyake,"Sonoko Nakano, Mitsuko Graham, Masahiro Kawagoe",Misha Ge
 Women,Salma Elsakka,Julia Martyusheva,Julia Martyusheva
 Women,Salome Schmid,"Samantha Kuri, Elena Romanova",Samantha Kuri
 Women,Sama Jeraq,Iuliia Martiusheva,
@@ -1416,7 +1417,7 @@ Women,Sarah Abu Elseoud,"Bohdan Berezenko, Tiziana Rosaspina",
 Women,Sarah Everhardt,"Tatiana Malinina, Roman Skorniakov","Shae-Lynn Bourne, Lori Nichol, Carolina Kostner"
 Women,Sarah Marie Pesch,Svetlana Knorr,"Rostislav Sinicyn (Sp),  Simone Vaturi (Fp)"
 Women,Sarah Tunnicliffe,Michelle Mcintyre,
-Women,Sarina Joos,Linda Van Troyen,
+Women,Sarina Joos,Linda Van Troyen,"Edoardo De Bernardis, Marina Barova"
 Women,Sasha Tandogan,"Anuschka Gläser-Tandogan, Florian Just, Anna Bernauer",Steffen Hörmann
 Women,Saskia Zainchkovskaya,"Tamara Cvijanovic, Jeranjak Ipakjan, Chris Boyadji","Tamara Cvijanovic, Lloyd Jones"
 Women,Sayra Bessire,"Mikaël Rédin, Yoann Deslot",Cornelia Leroy
@@ -1454,7 +1455,7 @@ Women,Sofia Lexi Jacqueline Frank,"Tammy Gambill, Damon Allen","Drew Meekins  (
 Women,Sofia Muravieva,"Evgeni Plushenko, Dmitrii Mikhailov",Nadezhda Popova
 Women,Sofia Nekrassova,Jekaterina Nekrassova,Jekaterina Nekrassova
 Women,Sofia Pastor Molina,"Laura Fernández, David Casallo","Laura Fernández, David Casallo"
-Women,Sofia Samodelkina,Rafael Arutiunian,"Shae-Lynn Bourne, Joey Russell"
+Women,Sofia Samodelkina,Rafael Arutiunian,Shae-Lynn Bourne
 Women,Sofiia Dzepka,"Ekaterina Moiseeva, Maxim Zavozin, Olga Simonova",
 Women,Sofiia Ekzarkhova,Victoriia Blazhennova,Margaryta Samoylenko
 Women,Sofiia Hryhorenko,Alina Mayer-Virtanen,Ekaterina Ivleva Guarise
@@ -1543,7 +1544,7 @@ Women,Victoria Lange,Olga Kovalkova,
 Women,Victoria Sutton Hop,"Fernando Montiel , Diego Saldaña",Diego Saldaña
 Women,Victoria Yonemori,"Oula Jaaskelainen, Tracy Wilson, Ernest Pryhitka, Paige Aistrop",Jeff Langdon
 Women,Viktoriia Iushchenkova,Alexander Smirnov,Dmitri Lapshin
-Women,Viktoriia Safonova,Oksana Matveeva,"Sergei Verbillo, Julia Goryunova"
+Women,Viktoriia Safonova,Oksana Matveeva,"Artem Fedorchenko, Julia Goryunova"
 Women,Viktoriya Vagapova,Irina Sazonova,
 Women,Violet Zhiyan Ee,"Rafael And Vera Arutiunian, Nadia Kanaeva, Denis Petrov, Bianca Butler","Scott Brown, Nadia Kanaeva"
 Women,Vipanun Hetrakul,Spencer Lee,
